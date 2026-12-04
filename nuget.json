@@ -1,227 +1,213 @@
 [
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia/11.3.10",
-    "sha512": "9342d159e569a5f94d18fbe2b18c62e39726a0b1ce4d7b9c7427e08d0cd2d447bc6dadbf7ef00bc705ef20254decfbe26f8454d65660e0d752cd140772399706",
+    "url": "https://www.nuget.org/api/v2/package/avalonia/12.2.1",
+    "sha512": "d36e7d5523c337495b409bb0c557cc9f6c376e702d4758ef724cfebb44d5e69bfe79979b1924a09c23599045d7d9709a9fd39a439bea653d03c7ecb5a230d0cc",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.11.3.10.nupkg"
+    "dest-filename": "avalonia.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.angle.windows.natives/2.1.25547.20250602",
-    "sha512": "5cf4ba739c4fe0bf9e36ad2b4d481338239ea98216e6188f8c2f7af5efbdcb8926ce7d6af2df951071f8d9294d4d25ce1e52835f2bf4ac08c3dceba5e503ae60",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.angle.windows.natives/2.1.27548.20260419",
+    "sha512": "8f74325403c40e4238fe3a77ac4a5bbe2e50e02c014492d5d233bf42546e0d4f2def8d7985ead670dc5c8e1ed567ac53a53c78819bf3fae9e705ee21f3a3ddc8",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.angle.windows.natives.2.1.25547.20250602.nupkg"
+    "dest-filename": "avalonia.angle.windows.natives.2.1.27548.20260419.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.buildservices/11.3.2",
-    "sha512": "233f868e74ab91e56818004ad0aa7d0bb6e978044ddcf0061e373ada06a1846b17a82e94c777ab907ba484c1873d2212b47d3539d2694e89a415f1af047c3045",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.buildservices/12.0.0",
+    "sha512": "4e509cf39b24557e226e181f5823bdecc9a48b927c16c4ae96e670a2f84a79d08a32dbc4e216aa2a2ecd0124e85466b8b5f540a81371356ca6c06dc56d403a50",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.buildservices.11.3.2.nupkg"
+    "dest-filename": "avalonia.buildservices.12.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.controls.colorpicker/11.3.10",
-    "sha512": "8746f9e22bda024d66d13526968155f85f348b5f942f84bf659951e2aba16ae5c867873e7b0e2aef5652dd62b622f31e2b45cf2b2d4eb486853dca0401a7f184",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.controls.colorpicker/12.2.1",
+    "sha512": "ff302a203d73ba19847b6e63d16f60267315afa4c984c2df34418817ffb15882eafe42da7defdb43db6fd97cf4358a7107aba3bc5dc0695272209141fbce74aa",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.controls.colorpicker.11.3.10.nupkg"
+    "dest-filename": "avalonia.controls.colorpicker.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.controls.itemsrepeater/11.1.5",
-    "sha512": "b1f9aae416119a84ce5bc431f67d24801a925ae3b332b3247a281519d93fb909d8fb2b31c14f96ecdb8098eb15f48475306325b2cbb408bd16e4fb1ebebbc465",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.controls.itemsrepeater/12.0.0",
+    "sha512": "2a9ef555a7b770602e191bac80797adb9d2b1b6f346736ca4c548d03fe0282d8f861696319d2ccbf4d9a0cad21dcdaa8fb41a9f1db28a184c0f5437628778390",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.controls.itemsrepeater.11.1.5.nupkg"
+    "dest-filename": "avalonia.controls.itemsrepeater.12.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.desktop/11.3.10",
-    "sha512": "f9ee2f5b19900d4497d3e8ca44a2d39b11303ed88b95a648c6b4c8672035f54d8049c5d8dcdb00aebc2ad99b66bca09b8acbdfe20623b2d93cbba8f759169140",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.desktop/12.2.1",
+    "sha512": "a5839fc07b1a73f38aec1ea336a40e04ec4ae8bb6059e711a3ef4c9c0f6b2d95f84da3a15d999bf2792d967bd3783b3d518c8a4fd9916cff53cc1e50d42ff7ad",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.desktop.11.3.10.nupkg"
+    "dest-filename": "avalonia.desktop.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.diagnostics/11.3.10",
-    "sha512": "4c8ff17ba5d5d6989b19d6ecb0134761ee3f3b8d69423538c1be528091911fe95e466b03c27c77b208d1318cab434b005d6ca9d8e79eb46ccefc30b5e7cde0b0",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.freedesktop/12.2.1",
+    "sha512": "185ee9d1a94d5ea7e60e390ab59a1c1eddb530a69ab093b555ffdd87a620e9ae503caea3d9f6efacc149a3453e7a6b9c42db7dc3ae0ba9cbac762cc88f69ad10",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.diagnostics.11.3.10.nupkg"
+    "dest-filename": "avalonia.freedesktop.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.freedesktop/11.3.10",
-    "sha512": "693ec1865ba1d9df1c4cf8b57ff05d16ec043bd95933b2713fc96a8ef4504b175cd3ba084390f871e6ea7d6745cce1b00e493ecf88c6a2f3dfad2c2641e6ddfc",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.freedesktop.atspi/12.2.1",
+    "sha512": "95630a826e960af0601a732927cc7bc8086123d085caad91c9d674cb0fc0f56c25ee7b4ec4226de7fdb99d316bad216d6ffacbc213a10e5b314dae6b0ee30ca8",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.freedesktop.11.3.10.nupkg"
+    "dest-filename": "avalonia.freedesktop.atspi.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.native/11.3.10",
-    "sha512": "9d5a8276324d9f8cb1a07dc756f8f6a0865574342546bfa532ba0d0c03a38e4e5280fff69396ba5fc8f39095039a115b1d1ae5a23d29793923d2414633646a4c",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.harfbuzz/12.2.1",
+    "sha512": "074e6a688c2a954c13d234ac1a1e97780c7830f73b05af2e96d725bd49676e60298cd4ba2b2b70ab3189f6c425923a64897db5e80e475515e31ed182165985b7",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.native.11.3.10.nupkg"
+    "dest-filename": "avalonia.harfbuzz.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.remote.protocol/11.3.10",
-    "sha512": "62bf99b5056fb20bb9064b129861e63930b5b3a5c1194889d2206fbfb8a15041d99ef47137d14659b359c32ee98caed494cfc0ec03b4fbebf2ebf0f92eb40ba9",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.native/12.2.1",
+    "sha512": "00ac7ee9c77769a482c1bba9e9126bbd7ff030847ea222d6334161fa159ac96d4006aa1a2467615a220e4c5d2d2004283022cc05e292d26e8538d121a3355d0a",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.remote.protocol.11.3.10.nupkg"
+    "dest-filename": "avalonia.native.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.skia/11.3.10",
-    "sha512": "0c4a3b86fba09e6e8c88096b102839a78e60cbb2a6b7bbb99bc51b42074473f5766b6b15e0c766749a4175470f9c9763baccfc5ab37fa12a2a14954be07c47aa",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.remote.protocol/12.2.1",
+    "sha512": "0a8d53892e1403a6bc3dc489922a3d54e6157f4ab6d2a8ca9c2904fef5a131ca25af7a216826f6b0191c08c76a142daacfdf4b3f0e726ec6e881f734632ebf4f",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.skia.11.3.10.nupkg"
+    "dest-filename": "avalonia.remote.protocol.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.themes.fluent/11.3.10",
-    "sha512": "8cfb23083c6164b040ca14ce53a2fa40758adf5dee82ffcdf9c2e02d96618101dd76eabe1110f169dedf990b8b901ccca076ed08b4c2442882f198973e363763",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.skia/12.2.1",
+    "sha512": "1c176ba917076c9f8c25687919666107fe0de2f0a4d00b5b45982196dc45c12fa3687739c428292de60a96fd7795bef570c38ce7ca8ec74dd982aec1c6783664",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.themes.fluent.11.3.10.nupkg"
+    "dest-filename": "avalonia.skia.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.themes.simple/11.3.10",
-    "sha512": "a6bd2f160bac8ea9b638fe2a81779d5fb081d6bcd5b997c06cce86d232c6711191ce61969c057f9fce1fa6f7d9254f795768257603e2a2e2c1af55e3da0dbd3c",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.themes.fluent/12.2.1",
+    "sha512": "d2d55b4f1a58db4566e882d0cb25ce40e5b2661f2df107630be48843b9cd5fec6b1b74b8522b9008833e9bd6c897451a37adfe74debf1279515dae3b72180791",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.themes.simple.11.3.10.nupkg"
+    "dest-filename": "avalonia.themes.fluent.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.win32/11.3.10",
-    "sha512": "9db1a412f6747d845b320d32c6e1c1b4b16f65d1387e432f358c2ccb90fe8fa3a15c9d15f83ffb6a468fb8a8163b6c8ebdc353aa84ebfd81b9614284c409629f",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.win32/12.2.1",
+    "sha512": "fe0f3d8d7f8c0bed73fb4a568b68a4dff159c4ce8ef8ae28d327b01c4630cf32611881cb594042630539f39a007e95695fcc28f55639e7c431a4a3a3806de2e3",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.win32.11.3.10.nupkg"
+    "dest-filename": "avalonia.win32.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/avalonia.x11/11.3.10",
-    "sha512": "f38d65b2426f20e0e409e2644fcb61bfb5aa12654aabead8c3b46ff24965b8877c4d3cefc5d13ca920639cd499b723ff7a597d538cb527b3b739dc25adb74ae2",
+    "url": "https://www.nuget.org/api/v2/package/avalonia.x11/12.2.1",
+    "sha512": "36611e215a26b59c353f446a56999cee4c4a0037bbab81acd3bdef8e236d5543c0856762ecbf1e3ba8ec62d5d231475c9506e4617e9e1664be94cdc2edfd16f8",
     "dest": "nuget-sources",
-    "dest-filename": "avalonia.x11.11.3.10.nupkg"
+    "dest-filename": "avalonia.x11.12.2.1.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp/8.3.1.1",
-    "sha512": "ed1d94447956fa595c4867fe3eeb4a7b67c97e00e0da5a72762362212cbf25e62be5936e59617c94a1cbd4e6bbd0ac902854d0d36866bd920ed6a85ae663ac8c",
+    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp/8.3.1.3",
+    "sha512": "8493b36e88beedfc80e12f13e3b986fb1e5560c4c8df86e672c1cad24a623fa36adc9a1a82f566fda3784f7a2d58975d10273ea65b7bcb119afc126b11a452c8",
     "dest": "nuget-sources",
-    "dest-filename": "harfbuzzsharp.8.3.1.1.nupkg"
+    "dest-filename": "harfbuzzsharp.8.3.1.3.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.linux/8.3.1.1",
-    "sha512": "4dbffeb5d07c377b5f6d7d54a658c6e272fa786869c4e6a6fdbf8bbf85f89d01a606ddfe240592f36ddd37807470f0546bbc7de9a6eb0508da15e91d14a95617",
+    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.linux/8.3.1.3",
+    "sha512": "c413a4244f1fcf0caddd8e039f7e96324cee45ec0970aae23fc324bf40a8808c5fcf9e2b386be5a920f95e37cc2ee03a68d3dd7092fb9091c155e52a729ac8d7",
     "dest": "nuget-sources",
-    "dest-filename": "harfbuzzsharp.nativeassets.linux.8.3.1.1.nupkg"
+    "dest-filename": "harfbuzzsharp.nativeassets.linux.8.3.1.3.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.macos/8.3.1.1",
-    "sha512": "063155862a999d07c01e4df3b2df2d23aa320c25ee62509b0bde657ec8797e0c6fe95fe4b29e9f6b2e9a0120dc76df431c547f7baf9faa19936c5a9eb78da2e6",
+    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.macos/8.3.1.3",
+    "sha512": "64222e104f945cc284c08fd98feaa4dbb355b92990eb77858d4179ab6ea112d1e6a127198075e9274745044fd41e99f691c4c68a138ddfd438c5ebdbb0571602",
     "dest": "nuget-sources",
-    "dest-filename": "harfbuzzsharp.nativeassets.macos.8.3.1.1.nupkg"
+    "dest-filename": "harfbuzzsharp.nativeassets.macos.8.3.1.3.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.webassembly/8.3.1.1",
-    "sha512": "746d52bf1820d897211982b466d274477dc2e698a97827cb6dc5303b2355ad9ec7929902d484be205282bec2ebaad2824952d7096ae3b03c4a9be5ee8384d9db",
+    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.webassembly/8.3.1.3",
+    "sha512": "a7991dc993e42ef2e10785d41193cdd731c03c135e8db4c09cb493a3d364a634a07f47ab035cb63ada41e643ff089cd461f1ab5844402f4cd30eecd3ad68b200",
     "dest": "nuget-sources",
-    "dest-filename": "harfbuzzsharp.nativeassets.webassembly.8.3.1.1.nupkg"
+    "dest-filename": "harfbuzzsharp.nativeassets.webassembly.8.3.1.3.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.win32/8.3.1.1",
-    "sha512": "5bf6504c34f9040445d6f88d975896b289cb622b4de109761e721cb83e8d3301686eedd6a67a9dd5e4742feba6d5ed1d106932372f43159926712ad6f1e02af3",
+    "url": "https://www.nuget.org/api/v2/package/harfbuzzsharp.nativeassets.win32/8.3.1.3",
+    "sha512": "156ab246a79aeb509672b10c109a1fa29e59b3ad1eb9713ac331e2f11b6bac4b7a96bcb765a8e2da4d3f59bb54d5b648e870aeae4d22543baca28b17cb046fcf",
     "dest": "nuget-sources",
-    "dest-filename": "harfbuzzsharp.nativeassets.win32.8.3.1.1.nupkg"
+    "dest-filename": "harfbuzzsharp.nativeassets.win32.8.3.1.3.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microcom.runtime/0.11.0",
-    "sha512": "c00731176e34ea7b936ad58a38639843c790b027b714ed5d3ea828b85ea94b14a502ded52ca7f60bb10c0ac0e744bd6e62fdcce0108ebaaf9731c408eece031e",
+    "url": "https://www.nuget.org/api/v2/package/microcom.runtime/0.11.7",
+    "sha512": "9f257d7c1ba02074d9cbbee163f5bdaf8e400ea69c71067be9ea2b128cc6cd1e76655d298038b6219c3a0c9831b4f6fe14e3c704440f42f1b9c7b60acd5318d5",
     "dest": "nuget-sources",
-    "dest-filename": "microcom.runtime.0.11.0.nupkg"
+    "dest-filename": "microcom.runtime.0.11.7.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.aspnetcore.app.ref/10.0.0",
-    "sha512": "1dc4f331f4fbe33db0c79be2ac2500f0082f89701f3fd2cedd3a14982220f403062b8a21ad4c217d05872b8104d9e829124d632af0ded593cf957f5cb2008c97",
+    "url": "https://www.nuget.org/api/v2/package/microsoft.aspnetcore.app.runtime.linux-arm64/10.0.12",
+    "sha512": "a9489cb37d82212ec1c5269cdd4f8b97139a688443b52bb08d4011012d593e82e68444c3e19e45a44135190c732aa8652bb20877457d1ee694e8f096145c3a39",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.aspnetcore.app.ref.10.0.0.nupkg"
+    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-arm64.10.0.12.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.aspnetcore.app.runtime.linux-arm64/10.0.1",
-    "sha512": "6d03216462c8425687b65c5bfb586c4cb9e081917fae2f23b02e1d033de5028a27f8c03078acf4aabe88a550310a103a36e85aa29eee9726536219be57348f06",
+    "url": "https://www.nuget.org/api/v2/package/microsoft.aspnetcore.app.runtime.linux-x64/10.0.12",
+    "sha512": "33771945bb6b0a3155d5a274780d8c6c805ed820775cee7a764a81a118c8ca100aa3796e0b393b02a4adcabe6ee3feda9f6fd217ee9e8e16b35ad88071d4e5b0",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-arm64.10.0.1.nupkg"
+    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-x64.10.0.12.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.aspnetcore.app.runtime.linux-x64/10.0.0",
-    "sha512": "5fc35c7082ca8ff684563cf51ade74cc6951a652076c8f87eae46fdb2158f4a8a833eb0a32075b35302c469f501b86b0e51180f488596317070906fc01373e5d",
+    "url": "https://www.nuget.org/api/v2/package/microsoft.aspnetcore.app.runtime.linux-x64/10.0.15",
+    "sha512": "398f616b0ac01449e1d45d256ca3007174404cc4cf3a83035b06b64b6dc4d0c3e9b722e019c05541e1448775dad81dd23079410d8a6328901ba24ac95da99fa3",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-x64.10.0.0.nupkg"
+    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.aspnetcore.app.runtime.linux-x64/10.0.1",
-    "sha512": "04b5de30e7cc8a9f6fabcfab71ed3e0e05fcf83466c63af149e3bc24e1a21c9ee80fdad81dd5fea52a9a6a48f07bbcbba0c2032a6d4c0b89c9145a5ab8797195",
+    "url": "https://www.nuget.org/api/v2/package/Microsoft.NETCore.App.Crossgen2.linux-arm64/10.0.12",
+    "sha512": "e409514bd52bf8614473bca2a3a0230e06696874bcb5375078658256b77f69723c97cdfe262cb5f335d3905f538d2afda62f3683a1cd947c0c6e988221eb36d5",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.aspnetcore.app.runtime.linux-x64.10.0.1.nupkg"
+    "dest-filename": "Microsoft.NETCore.App.Crossgen2.linux-arm64.10.0.12.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/Microsoft.NETCore.App.Crossgen2.linux-arm64/10.0.1",
-    "sha512": "7085e94dd4319c8a69da8d841d14388452dd32b0527bb937ffd09efb48b3ed688887892bdbcc6119b3bb7d5dd51f84f8f07672a1b35f35e0587d5cf6b6f364dc",
+    "url": "https://www.nuget.org/api/v2/package/Microsoft.NETCore.App.Crossgen2.linux-x64/10.0.12",
+    "sha512": "841adba45968361dc19420cbc4f7dfdc495898652e40cd994ca95846d19761a93d7bed270cc4a6b5073102931fd3a7fc338986c84b06092b1c5b4067b89b84da",
     "dest": "nuget-sources",
-    "dest-filename": "Microsoft.NETCore.App.Crossgen2.linux-arm64.10.0.1.nupkg"
+    "dest-filename": "Microsoft.NETCore.App.Crossgen2.linux-x64.10.0.12.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/Microsoft.NETCore.App.Crossgen2.linux-x64/10.0.1",
-    "sha512": "97ad4a863975c6b2aad705495685056fbda824e37bba07f53992baafe5e0301c62025d58866db7225796167d028f6f2081a0356e043bf8f75e2258fd242f62cc",
+    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-arm/10.0.12",
+    "sha512": "da5a0b50b091d28f411d3eb3e3c1208a7eea9ec15fd030b455356adfbfedc00b1078a7bba057dadc1bedcc5a51cfc8eade674fa76c4f6edcd69e5cf346cec4da",
     "dest": "nuget-sources",
-    "dest-filename": "Microsoft.NETCore.App.Crossgen2.linux-x64.10.0.1.nupkg"
+    "dest-filename": "microsoft.netcore.app.runtime.linux-arm.10.0.12.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.host.linux-x64/10.0.0",
-    "sha512": "730e2617e32058fb951d65f8a1bc6645aed9929ed42c34ba477325076d5debec795ae0eb11bba7b7fbc23e8bb92cc2f7441105a4a62a1618f12f533d0f740930",
+    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-arm64/10.0.12",
+    "sha512": "c22ee365f184553b9a8e20f9471fd12f9b064467079f977a514ea8fc7e8885ec431e556968f1ade51e8989c21c10489eb4a01811ab6e30ccec4a7148dba0c86e",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.netcore.app.host.linux-x64.10.0.0.nupkg"
+    "dest-filename": "microsoft.netcore.app.runtime.linux-arm64.10.0.12.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-arm/10.0.1",
-    "sha512": "fd215ca4a98684a3c4759fdd1e842e4bbc5275562dac61466f2a50c4b4e54178b40ac3e17e0403783c2ebda61ec1f070d0632c03dbc5a2796e15e3a50b32a671",
+    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-x64/10.0.12",
+    "sha512": "15627c8b1b1f73eb27ce8c18c805254461de84f8c7f71b662e0d28c160d5d49bbd7547997fe38ab816a013e13f7e5304e47871eeb39b81c4954d741a93fc2f1a",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.netcore.app.runtime.linux-arm.10.0.1.nupkg"
+    "dest-filename": "microsoft.netcore.app.runtime.linux-x64.10.0.12.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-arm64/10.0.1",
-    "sha512": "5a5f987022694cd566ebb0353acf6d439e9c58c7304ed8bc2fc66e59425249189d61d6a20c952924d7e3ee9b58b0634c00ab9ef2fa9b350af7cd074a55c9a99a",
+    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-x64/10.0.15",
+    "sha512": "024eb2dc412ac0d4ff64be56100a066e3c63bbc322b17a67471611ca74627e8b5a28469d8615a4e7fcf6293bcd6e747202f32aadb376d534a7258e0dc594a1c5",
     "dest": "nuget-sources",
-    "dest-filename": "microsoft.netcore.app.runtime.linux-arm64.10.0.1.nupkg"
-  },
-  {
-    "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-x64/10.0.0",
-    "sha512": "58932d90464cd896e24bb55973f476fb7a9457188247e1b725ea50c1ccccd2a581aec469795a17189bbf6690db530afb02acf0266ea20fe6826d8a712bc2659e",
-    "dest": "nuget-sources",
-    "dest-filename": "microsoft.netcore.app.runtime.linux-x64.10.0.0.nupkg"
-  },
-  {
-    "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/microsoft.netcore.app.runtime.linux-x64/10.0.1",
-    "sha512": "2666e915df39c198a4013fc3e7bc08361b79aed7ec01096a406df836f4aedda8cc93d84dd5c67c3e612ecaca1955219aa7f2461777001cfebb67bc7d53c0ca5c",
-    "dest": "nuget-sources",
-    "dest-filename": "microsoft.netcore.app.runtime.linux-x64.10.0.1.nupkg"
+    "dest-filename": "microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg"
   },
   {
     "type": "file",
@@ -267,93 +253,170 @@
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/runtime.linux-arm.runtime.native.system.io.ports/8.0.0",
-    "sha512": "e65987a3417424f6f089c0ad5216a98c6eac5179bddde3917e24658127e812a8750e73429f27465525d3a9b41107832c91db37c1fd995ab7d9846be1decbc1ea",
+    "url": "https://www.nuget.org/api/v2/package/runtime.android-arm.runtime.native.system.io.ports/11.0.0",
+    "sha512": "be6c415b02c16dbaaeced5eb45ac95cbf06a641a44ff404faa29a6330979d156698c9a51e84d74cffb27c11e07151e607a9e9c70ad45b7bcfbfca25d0632909e",
     "dest": "nuget-sources",
-    "dest-filename": "runtime.linux-arm.runtime.native.system.io.ports.8.0.0.nupkg"
+    "dest-filename": "runtime.android-arm.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/runtime.linux-arm64.runtime.native.system.io.ports/8.0.0",
-    "sha512": "1ee424b36802df13ae16a88cdf4f1b679edf1de7973a9f14ce20f9ec99c22b8e006d56fa904465c7049362efccc8c5d2bff17751f04551f931a3ac15a6fb3e54",
+    "url": "https://www.nuget.org/api/v2/package/runtime.android-arm64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "ce06258d5e4815d04c841c3c9b0734e98b3bad4db235af2519feac7b604ca00fbc5f1ed340be6862466051c6360d937d9b8b763520c32f00b98a76c6707ff218",
     "dest": "nuget-sources",
-    "dest-filename": "runtime.linux-arm64.runtime.native.system.io.ports.8.0.0.nupkg"
+    "dest-filename": "runtime.android-arm64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/runtime.linux-x64.runtime.native.system.io.ports/8.0.0",
-    "sha512": "31e2b8622ae0ec4f94cb52a0f50d038c1e38312f522cabf09e2f89e9a653e294834ec8a0ea1b130bdc2041da8b7e60ef0da53dc7699fc2d141de8ec08dd1b32d",
+    "url": "https://www.nuget.org/api/v2/package/runtime.android-x64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "4e2b82fe04a1bfd32b6acf41e64770fd1a82372ffeaa0204efa733faf0e856ed96300b07e5f51f6fca3e1c9b30c34ffaa7d049c870b70e59078c985c35c60f68",
     "dest": "nuget-sources",
-    "dest-filename": "runtime.linux-x64.runtime.native.system.io.ports.8.0.0.nupkg"
+    "dest-filename": "runtime.android-x64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/runtime.native.system.io.ports/8.0.0",
-    "sha512": "a4f1590f24cc717d3ea92a527dbb84751f0e63334dfb2613c8c75c5938943d89ae7337ac545282c05c55e57f1e75acec8f04f3ba16e7374dabe99f86d263e094",
+    "url": "https://www.nuget.org/api/v2/package/runtime.android-x86.runtime.native.system.io.ports/11.0.0",
+    "sha512": "0de878da257d9ca9d1ba8dd0c504ae810faeb28d8511c3730908e8b87b83393d7b4e0c55ac42b95ee4779c87d5b7527e20ece96d618e268750239a0be4a49c8d",
     "dest": "nuget-sources",
-    "dest-filename": "runtime.native.system.io.ports.8.0.0.nupkg"
+    "dest-filename": "runtime.android-x86.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/runtime.osx-arm64.runtime.native.system.io.ports/8.0.0",
-    "sha512": "f54823eff5e2ff5c9a3c50c07bec9efc3dc249f4d393fa2f61c177934115ec0b660815221f1f91da3cc3a9a181ab427a59c2ece5394023e1dc56600506146526",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-arm.runtime.native.system.io.ports/11.0.0",
+    "sha512": "cf549c79f1cd17085922ff5e775ab3e6e82d4ce2af02912b68f7f5eec7be3c4ba5ff6cf5bf2945b84715d57b77fbd3a9536083bbeca1c22d104b3900d2bbf9d1",
     "dest": "nuget-sources",
-    "dest-filename": "runtime.osx-arm64.runtime.native.system.io.ports.8.0.0.nupkg"
+    "dest-filename": "runtime.linux-arm.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/runtime.osx-x64.runtime.native.system.io.ports/8.0.0",
-    "sha512": "8a15831ce4af69f38edbead73650e2c44fcca691cf0265de2ea84406112ef87748279fd81715810625987efacaaaaf9c4c16b43aad1d2cd64db740f91766a2e8",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-arm64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "48e5391604c0efb26c9f12e0cf11b04559df83563282e8caf9d64008e6dc5fb35352065087283a780ec7fbefb1edfe36a84191e08e84732825e1b64dd8eb7104",
     "dest": "nuget-sources",
-    "dest-filename": "runtime.osx-x64.runtime.native.system.io.ports.8.0.0.nupkg"
+    "dest-filename": "runtime.linux-arm64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/skiasharp/2.88.9",
-    "sha512": "3a2ffa5e05f45cdb80e6735ee947e91e08ff145fc50c7882e75d44b6ae0c2cd733420d15b6a4274a186b3a79d463a1273e27ff7fd79a51d0937251ebb6ef761d",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-bionic-arm64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "e164923d49830220ff9e747416017b3fdd9b0e42e86d161b22c5f6c4fec430937920c3d0a1f4aa0ae96914284177c520715c20ee5418912cbf97848db2180d49",
     "dest": "nuget-sources",
-    "dest-filename": "skiasharp.2.88.9.nupkg"
+    "dest-filename": "runtime.linux-bionic-arm64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.linux/2.88.9",
-    "sha512": "5c6a3e93a18e70e6adcd548bd2f76fa311114346ce4d812e520f250d33342d5ad8d05ea285433bd15cb19bbc48d9bbf2ef7d1f1725dd71705accefaba3f46892",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-bionic-x64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "9969c88d268a69b9bf02729d5b37f69c5bbe2c209b16de40d0fed5a18ca53bdd48e1be6a60e8c45aba6eb55f1817f472879a7b0f50d352e21750caa9010ce986",
     "dest": "nuget-sources",
-    "dest-filename": "skiasharp.nativeassets.linux.2.88.9.nupkg"
+    "dest-filename": "runtime.linux-bionic-x64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.macos/2.88.9",
-    "sha512": "74cfb865746f2911935290bfb92469b331e50415d5abeda87598ebdb4049c52af84a5daeda41ebcb0bbaec6a7debb42d83cdc6c9f61cea55d43c720a78c3ebce",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-musl-arm.runtime.native.system.io.ports/11.0.0",
+    "sha512": "033004cc98fd6ae816dfb82e2848c4bec681ae1011c5e04e8b23337b1404895e0791882aa5d6e818437a3eb2e449772dbfdde7e072343531e9a80fcc8ee9fd39",
     "dest": "nuget-sources",
-    "dest-filename": "skiasharp.nativeassets.macos.2.88.9.nupkg"
+    "dest-filename": "runtime.linux-musl-arm.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.webassembly/2.88.9",
-    "sha512": "c1815d86904c25e1bc3e43b22cc4b2db0ec931c13dd4d9505a2b6cb0ca1d24329f725bce650af1b0dc12bc70d8352cc19f2ac452aab462e7af4787d4601e0e0a",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-musl-arm64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "b641bb3f51f6b9b408939804c60e05e536cf8ca404b44ea96c559a7682f42715f5a6371f9ee041afe269ffa3335d72fb50e80d4b4807282332a65c28a51449b2",
     "dest": "nuget-sources",
-    "dest-filename": "skiasharp.nativeassets.webassembly.2.88.9.nupkg"
+    "dest-filename": "runtime.linux-musl-arm64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.win32/2.88.9",
-    "sha512": "d18bd8194041c7ffb79302d4f1be584e8c024e88b12cb4669a738cae551da3d3e3924087bb0aa42d34a9003cfb35037d73637894e67d02223d100a1b4215eeec",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-musl-x64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "f3cc05372b31e6e00031e3324d7414b9131bc00e9832cb917c3b46b9f4849941e1a19ec4d590649a106ca223ccb16deef7e65d19c90668759404a30ea0711044",
     "dest": "nuget-sources",
-    "dest-filename": "skiasharp.nativeassets.win32.2.88.9.nupkg"
+    "dest-filename": "runtime.linux-musl-x64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/system.io.ports/8.0.0",
-    "sha512": "2c824219f38ee7afb45dbd2d8ea77f53bff8d2a117d03bb454fd166e7467510d6d457814cc2c1c7741e911ff7ebcb79a9f9259273c9a90016a9e2aa87ddb2345",
+    "url": "https://www.nuget.org/api/v2/package/runtime.linux-x64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "492ee963f597813ff0f1b0327ef848ab6337fd0462f4fbc23a414ee4a176c08257ed23553276d50e63c048b05f7ce40e779e1ee92f482bc7c0809e5087680bec",
     "dest": "nuget-sources",
-    "dest-filename": "system.io.ports.8.0.0.nupkg"
+    "dest-filename": "runtime.linux-x64.runtime.native.system.io.ports.11.0.0.nupkg"
   },
   {
     "type": "file",
-    "url": "https://www.nuget.org/api/v2/package/tmds.dbus.protocol/0.21.2",
-    "sha512": "01e55dad6b1b3060cf3022727231db50ae1272f8d71112783f9213fe1adc930cd8ee60227f7b5569711287858086a9e882beda137ebd08c279fda23c89af25f2",
+    "url": "https://www.nuget.org/api/v2/package/runtime.maccatalyst-arm64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "c5eeebc44b62c7d7f17afcb67124f663947f81bbad531ff4ebafeccb5a45e695e33b0e582dad49219776fc3d3d69abdd2909f2223b56c5e78882cfb9740bca45",
     "dest": "nuget-sources",
-    "dest-filename": "tmds.dbus.protocol.0.21.2.nupkg"
+    "dest-filename": "runtime.maccatalyst-arm64.runtime.native.system.io.ports.11.0.0.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/runtime.maccatalyst-x64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "42e3a49d454cf0d7fece04603f143e07c805eb0a22733864c24c25803080219b2fe810e88fc4ce8dd801cd1cf0181fe9207ba6df78cfacf25d15f3128e53eaad",
+    "dest": "nuget-sources",
+    "dest-filename": "runtime.maccatalyst-x64.runtime.native.system.io.ports.11.0.0.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/runtime.native.system.io.ports/11.0.0",
+    "sha512": "54d5ba085cf8cf11f0da0d6f732e90b89144d722449b8f67ead613ee1b4a53f6399ac43b0c0de7c43c57448025b7eed0d50fcdaa24ca229a303d74920a5146f6",
+    "dest": "nuget-sources",
+    "dest-filename": "runtime.native.system.io.ports.11.0.0.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/runtime.osx-arm64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "93181086968f28e64b28cb6c775585982c04f90016fe2bf1cfd9993baedc5ed70a313c85a96467339d1a03fc259071a62071b713f49fd1b407567d9614dd2dbe",
+    "dest": "nuget-sources",
+    "dest-filename": "runtime.osx-arm64.runtime.native.system.io.ports.11.0.0.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/runtime.osx-x64.runtime.native.system.io.ports/11.0.0",
+    "sha512": "e59e848d16de898cfe3b1eafaa55030afe0dc2c48c20811a13c395bede136070e51851eacc4aace881ef1c304463bea2bd0cf261af1f6b3f3bbd1cd4870c5ecb",
+    "dest": "nuget-sources",
+    "dest-filename": "runtime.osx-x64.runtime.native.system.io.ports.11.0.0.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/skiasharp/3.119.4",
+    "sha512": "712925fbacdfbd34c5d7c06bce5b2ae19c5062dcf4000aa57ec2c446b4b6cd6827c58153027e1c6090ec264f0997b347f4459995c88c21db094c4d9240ca95a5",
+    "dest": "nuget-sources",
+    "dest-filename": "skiasharp.3.119.4.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.linux/3.119.4",
+    "sha512": "f839cc35826b865ad45180427a16e2d7797be838192335aafcf3dcfda8b110ca04d7cf1aebf5f300c4adbf875454638d476fe8c44e9b32b388562bde0d558f72",
+    "dest": "nuget-sources",
+    "dest-filename": "skiasharp.nativeassets.linux.3.119.4.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.macos/3.119.4",
+    "sha512": "518871337537a3fa204530d70265b8fdcc81be29de8c8871b6a20526982372cc4f56e218e552e0c6cf3778fb8e05f341bbbb7f59e85317ec3810be6c7620640e",
+    "dest": "nuget-sources",
+    "dest-filename": "skiasharp.nativeassets.macos.3.119.4.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.webassembly/3.119.4",
+    "sha512": "7290a28edd9634635ad098cf839498d1ad5d437ef3ab66b22b6f4cb2616403d2e3d057bf0dc3d9653bce4133b49a3396f493db4da350ff8b8c1c115dd56e2851",
+    "dest": "nuget-sources",
+    "dest-filename": "skiasharp.nativeassets.webassembly.3.119.4.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/skiasharp.nativeassets.win32/3.119.4",
+    "sha512": "445bfd7c9305522e385110a672a43f15acbfb36b5c985c5af540db534f99ceb3a7ddf933a20587ee0527b14edf1b19cb9b167e781bea275ca2b3b77d9a0259cf",
+    "dest": "nuget-sources",
+    "dest-filename": "skiasharp.nativeassets.win32.3.119.4.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/system.io.ports/11.0.0",
+    "sha512": "570bc1d1291c93efaed33f79160a92be8f4035e786cebc843131eebf0486bd4069b02d8a811a12d986dcef05601631b98895990eb9f9f5334ed15b94af6e17ca",
+    "dest": "nuget-sources",
+    "dest-filename": "system.io.ports.11.0.0.nupkg"
+  },
+  {
+    "type": "file",
+    "url": "https://www.nuget.org/api/v2/package/tmds.dbus.protocol/0.94.1",
+    "sha512": "97a1d09bf372e13ca01fb7715294e3f46f56a22206090b9c788df337681706b2a14b3d92a5be499716fda40449ad23dbc72496eb9848cbd92aeaed576465398c",
+    "dest": "nuget-sources",
+    "dest-filename": "tmds.dbus.protocol.0.94.1.nupkg"
   }
 ]
