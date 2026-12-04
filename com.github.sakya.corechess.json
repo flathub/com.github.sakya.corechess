@@ -80,22 +80,22 @@
         }
       },
       "build-commands": [
-        "cp *.nnue ./src",
-        "cd src; make -j build ARCH=$ARCH",
+        "cp *.nnue ./src/",
+        "cd src && make -j$(nproc) build ARCH=$ARCH",
         "mkdir -p /app/bin/Engines/stockfish",
         "cp ./src/stockfish /app/bin/Engines/stockfish/",
-        "cp ./*.nnue /app/bin/Engines/stockfish"
+        "cp ./*.nnue /app/bin/Engines/stockfish/"
       ],
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/official-stockfish/Stockfish/archive/refs/tags/sf_17.1.zip",
-          "sha256": "8176a590c66780132e3e62bafdde2f46612478af5f6143959792d2230917f828"
+          "url": "https://github.com/official-stockfish/Stockfish/archive/refs/tags/sf_19.tar.gz",
+          "sha256": "519b653d0d1ffb96531d982ccbe5c6a19425e8388e0e3c2f70f34b424ab32d76"
         },
         {
           "type": "file",
-          "url": "https://tests.stockfishchess.org/api/nn/nn-1c0000000000.nnue",
-          "sha256": "1c0000000000a67d629999d932d0c373f7450ce43cd12d0562868f4eaf9ae2ad"
+          "url": "https://tests.stockfishchess.org/api/nn/nn-1a298aa575a0.nnue",
+          "sha256": "1a298aa575a085434d29027978dc36867fe9c5bcea9376654b7a8eba1e52dfc2"
         }
       ]
     },
